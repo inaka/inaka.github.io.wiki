@@ -2,7 +2,7 @@ In order to update the site follow these steps:
 
 ```bash
 git checkout dev
-cd scripts
+cd script
 make
 # Lots of output
 make run
