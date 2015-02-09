@@ -1,0 +1,1 @@
+In order to update the site just run the `update` bash script on branch `dev`, it will ask for a GitHub username and password at some point, make sure it's a user with access to *all* of Inaka's repos.
